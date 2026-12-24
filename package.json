@@ -1,6 +1,7 @@
 {
   "name": "lrs_roll_bot_sl",
   "private": true,
+  "type": "module",
   "devDependencies": {
     "@tgcloud/cli": "^0.3.0"
   },
